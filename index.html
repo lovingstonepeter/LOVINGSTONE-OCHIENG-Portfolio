@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="qOhHfvi36cpncUn5Em6P8MnYpe2ZiBTRuWYuxeD8pDA">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official portfolio of Lovingstone Ochieng Peter, a Java Backend Developer focused on Spring Boot, secure REST APIs, PostgreSQL, Django and practical software engineering.">
+    <meta name="author" content="Lovingstone Ochieng Peter">
+    <meta name="theme-color" content="#080d19">
+    <title>Lovingstone Ochieng Peter | Backend Developer</title>
+    <link rel="canonical" href="https://lovingstonepeter.github.io/LOVINGSTONE-OCHIENG-Portfolio/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Lovingstone Ochieng Peter | Backend Developer">
+    <meta property="og:description" content="Software developer building secure backend systems, REST APIs and practical web applications.">
+    <meta property="og:url" content="https://lovingstonepeter.github.io/LOVINGSTONE-OCHIENG-Portfolio/">
+    <meta property="og:site_name" content="Lovingstone Ochieng Peter">
+    <meta property="og:image" content="https://raw.githubusercontent.com/lovingstonepeter/LOVINGSTONE-OCHIENG-Portfolio/main/lovingstone-ochieng-peter.jpg">
+    <meta property="og:image:alt" content="Portrait of Lovingstone Ochieng Peter">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lovingstone Ochieng Peter | Backend Developer">
+    <meta name="twitter:description" content="Portfolio of Lovingstone Ochieng Peter, Java Backend Developer.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/lovingstonepeter/LOVINGSTONE-OCHIENG-Portfolio/main/lovingstone-ochieng-peter.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://lovingstonepeter.github.io/LOVINGSTONE-OCHIENG-Portfolio/#person",
+      "name": "Lovingstone Ochieng Peter",
+      "givenName": "Lovingstone",
+      "additionalName": "Ochieng",
+      "familyName": "Peter",
+      "url": "https://lovingstonepeter.github.io/LOVINGSTONE-OCHIENG-Portfolio/",
+      "image": "https://raw.githubusercontent.com/lovingstonepeter/LOVINGSTONE-OCHIENG-Portfolio/main/lovingstone-ochieng-peter.jpg",
+      "jobTitle": "Java Backend Developer",
+      "sameAs": [
+        "https://github.com/lovingstonepeter",
+        "https://www.linkedin.com/in/lovingstone-ochieng-peter-994640357/"
+      ],
+      "knowsAbout": [
+        "Java", "Spring Boot", "Spring Security", "REST API Development",
+        "JWT Authentication", "PostgreSQL", "Python", "Django",
+        "JavaScript", "Web Development", "Software Engineering"
+      ]
+    }
+    </script>
+    <style>
+        :root {
+            --bg: #080d19;
+            --bg-soft: #0d1525;
+            --panel: #111d30;
+            --panel-2: #15243a;
+            --text: #f4f7fb;
+            --muted: #a3b1c5;
+            --line: rgba(160, 184, 214, .15);
+            --blue: #55c7f5;
+            --violet: #9b8cff;
+            --green: #5ee0b0;
+            --shadow: 0 22px 65px rgba(0,0,0,.28);
+            --radius: 20px;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(ellipse at 12% 5%, rgba(56,189,248,.11), transparent 32rem),
+                radial-gradient(ellipse at 88% 28%, rgba(129,140,248,.10), transparent 30rem),
+                var(--bg);
+            line-height: 1.7;
+        }
+        a { color: inherit; text-decoration: none; }
+        img { max-width: 100%; display: block; }
+        .container { width: min(1120px, 90%); margin: 0 auto; }
+        .site-header {
+            position: sticky; top: 0; z-index: 50;
+            background: rgba(8,13,25,.86); backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--line);
+        }
+        .navbar { min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+        .logo { font: 800 1.12rem "Manrope", sans-serif; letter-spacing: -.04em; color: var(--blue); }
+        .logo span { color: var(--text); }
+        nav { display: flex; align-items: center; gap: 26px; }
+        nav a { color: var(--muted); font-size: .91rem; transition: color .2s; }
+        nav a:hover, nav a:focus-visible { color: var(--blue); }
+        .menu-toggle { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 10px; padding: 8px 12px; font: inherit; }
+        .hero { min-height: 680px; display: grid; grid-template-columns: 1.35fr .8fr; align-items: center; gap: 70px; padding: 92px 0 78px; }
+        .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--green); background: rgba(94,224,176,.08); border: 1px solid rgba(94,224,176,.22); border-radius: 999px; padding: 7px 13px; font-size: .82rem; margin-bottom: 25px; }
+        .eyebrow::before { content: ""; width: 7px; height: 7px; background: var(--green); border-radius: 50%; box-shadow: 0 0 12px var(--green); }
+        h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.2; }
+        h1 { max-width: 760px; font-size: clamp(2.6rem, 5.3vw, 4.6rem); letter-spacing: -.055em; margin-bottom: 22px; }
+        .gradient-text { background: linear-gradient(100deg, var(--blue), var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .hero-description { color: var(--muted); max-width: 690px; font-size: 1.08rem; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 32px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-radius: 11px; padding: 13px 20px; font-weight: 700; font-size: .92rem; transition: transform .2s, box-shadow .2s, border-color .2s; }
+        .btn:hover { transform: translateY(-3px); }
+        .btn-primary { color: #06111c; background: linear-gradient(110deg, var(--blue), #8ddcfb); box-shadow: 0 10px 28px rgba(85,199,245,.18); }
+        .btn-secondary { border: 1px solid var(--line); background: rgba(255,255,255,.025); color: var(--text); }
+        .profile-wrap { justify-self: center; position: relative; padding: 13px; }
+        .profile-wrap::before { content: ""; position: absolute; inset: 0; border: 1px solid rgba(85,199,245,.45); border-radius: 30px; transform: rotate(5deg); }
+        .profile-image { position: relative; width: min(310px, 70vw); height: 365px; object-fit: cover; object-position: center; border-radius: 24px; border: 1px solid rgba(255,255,255,.2); box-shadow: var(--shadow); }
+        .profile-caption { position: absolute; bottom: 27px; left: -20px; background: rgba(17,29,48,.94); border: 1px solid var(--line); border-radius: 13px; padding: 11px 15px; box-shadow: var(--shadow); }
+        .profile-caption strong { display: block; font: 700 .9rem "Manrope", sans-serif; }
+        .profile-caption span { color: var(--muted); font-size: .77rem; }
+        section.content-section { padding: 76px 0; scroll-margin-top: 82px; }
+        .section-head { max-width: 690px; margin-bottom: 32px; }
+        .section-kicker { color: var(--blue); text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 800; }
+        .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.45rem); letter-spacing: -.04em; margin: 8px 0 10px; }
+        .section-head p, .muted { color: var(--muted); }
+        .about-panel { background: linear-gradient(145deg, rgba(21,36,58,.92), rgba(13,21,37,.95)); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(24px, 4vw, 40px); box-shadow: var(--shadow); }
+        .about-panel p + p { margin-top: 14px; }
+        .skills-grid, .projects-grid, .approach-grid { display: grid; gap: 18px; }
+        .skills-grid { grid-template-columns: repeat(3, 1fr); }
+        .projects-grid { grid-template-columns: repeat(2, 1fr); }
+        .approach-grid { grid-template-columns: repeat(4, 1fr); }
+        .card { background: linear-gradient(150deg, rgba(21,36,58,.92), rgba(13,21,37,.94)); border: 1px solid var(--line); border-radius: 17px; padding: 25px; transition: transform .22s, border-color .22s; }
+        .card:hover { transform: translateY(-5px); border-color: rgba(85,199,245,.48); }
+        .card h3 { font-size: 1.08rem; margin: 12px 0 10px; }
+        .card p { color: var(--muted); font-size: .93rem; }
+        .card-icon { display: inline-grid; place-items: center; width: 39px; height: 39px; border-radius: 11px; color: var(--blue); background: rgba(85,199,245,.10); font-weight: 800; }
+        .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .project-number { color: var(--blue); font-size: .76rem; font-weight: 800; letter-spacing: .1em; }
+        .status { color: var(--green); background: rgba(94,224,176,.08); border: 1px solid rgba(94,224,176,.18); border-radius: 999px; padding: 4px 9px; font-size: .7rem; white-space: nowrap; }
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+        .tech-stack span { color: #c6d7eb; background: rgba(255,255,255,.055); border: 1px solid var(--line); border-radius: 7px; padding: 4px 8px; font-size: .72rem; }
+        .project-link { display: inline-block; margin-top: 20px; color: var(--blue); font-weight: 700; font-size: .87rem; }
+        .project-link:hover { color: #b4eaff; }
+        .approach-grid .card { padding: 21px; }
+        .education-card { border-left: 3px solid var(--blue); }
+        .education-card h3 { margin: 0 0 8px; }
+        .education-meta { color: var(--blue); font-weight: 600; margin: 7px 0 12px; }
+        .contact-panel { text-align: center; padding: 54px 28px; border-radius: 24px; border: 1px solid var(--line); background: radial-gradient(circle at 50% 0%, rgba(85,199,245,.13), transparent 55%), var(--panel); box-shadow: var(--shadow); }
+        .contact-panel h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 12px; }
+        .contact-panel p { max-width: 650px; color: var(--muted); margin: 0 auto 24px; }
+        .social-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; margin-top: 25px; }
+        .social-links a { color: var(--blue); font-weight: 700; font-size: .9rem; }
+        footer { border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; font-size: .84rem; }
+        :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+        @media (max-width: 900px) {
+            .hero { gap: 40px; grid-template-columns: 1.1fr .8fr; }
+            .skills-grid { grid-template-columns: repeat(2, 1fr); }
+            .approach-grid { grid-template-columns: repeat(2, 1fr); }
+            nav { gap: 16px; }
+        }
+        @media (max-width: 700px) {
+            .navbar { min-height: 68px; flex-wrap: wrap; padding: 12px 0; }
+            .menu-toggle { display: block; }
+            nav { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 0; padding: 5px 0 10px; }
+            nav.open { display: flex; }
+            nav a { width: 100%; padding: 9px 0; }
+            .hero { min-height: auto; grid-template-columns: 1fr; text-align: center; padding: 62px 0 48px; gap: 38px; }
+            .hero-copy { order: 2; }
+            .profile-wrap { order: 1; }
+            .hero-description { margin: auto; }
+            .hero-actions { justify-content: center; }
+            .profile-image { height: 310px; width: 255px; }
+            .profile-caption { left: -10px; bottom: 22px; }
+            section.content-section { padding: 58px 0; }
+            .projects-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 480px) {
+            .container { width: 91%; }
+            h1 { font-size: 2.55rem; }
+            .skills-grid, .approach-grid { grid-template-columns: 1fr; }
+            .card { padding: 21px; }
+            .btn { width: 100%; }
+            .hero-actions { width: 100%; }
+            .contact-panel { padding: 40px 20px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="container navbar">
+        <a class="logo" href="#home" aria-label="Lovingstone home">LOVINGSTONE<span>.DEV</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main id="home">
+    <div class="container">
+        <section class="hero">
+            <div class="hero-copy">
+                <div class="eyebrow">Open to Software Engineering Opportunities</div>
+                <h1>Lovingstone Ochieng Peter <span class="gradient-text">Building Secure Backend Systems.</span></h1>
+                <p class="hero-description">
+                    I am a final-year Bachelor of Science in Information Technology student and aspiring Java Backend Developer.
+                    I build backend applications and secure REST APIs with Java, Spring Boot, Spring Security, JWT and PostgreSQL.
+                    I also work with Python and Django, and explore practical AI integration and modern web technologies.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="LOVINGSTONE_OCHIENG_PETER_CV.pdf" target="_blank" rel="noopener noreferrer">View / Download CV ↗</a>
+                    <a class="btn btn-secondary" href="https://github.com/lovingstonepeter" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
+                </div>
+            </div>
+            <div class="profile-wrap">
+                <img class="profile-image"
+                     src="lovingstone-ochieng-peter.jpg"
+                     alt="Portrait of Lovingstone Ochieng Peter, Java Backend Developer"
+                     width="310" height="365" fetchpriority="high">
+                <div class="profile-caption">
+                    <strong>Lovingstone Ochieng Peter</strong>
+                    <span>Java Backend Developer</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="about">
+            <div class="section-head">
+                <span class="section-kicker">Introduction</span>
+                <h2>About Me</h2>
+                <p>My academic background, engineering interests and approach to building software.</p>
+            </div>
+            <div class="about-panel">
+                <p>I am pursuing a Bachelor of Science in Information Technology at Masinde Muliro University of Science and Technology (MMUST), School of Computing and Informatics.</p>
+                <p>My primary professional interest is backend software engineering, especially the design and implementation of secure, maintainable and dependable server-side applications.</p>
+                <p>I have worked on applications using Spring Boot, Spring Security, JWT authentication and authorization, PostgreSQL, Django and REST APIs. My development workflow includes Git, GitHub, IntelliJ IDEA, Visual Studio Code and Postman.</p>
+                <p>I enjoy understanding how application layers, databases, security controls and user interfaces work together to solve practical problems. My goal is to keep strengthening my engineering fundamentals while building software that is useful, reliable and maintainable.</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="skills">
+            <div class="section-head">
+                <span class="section-kicker">Technical Expertise</span>
+                <h2>Technical Skills</h2>
+                <p>Languages, frameworks and tools I use or continue to develop proficiency in.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="card"><span class="card-icon">01</span><h3>Backend Engineering</h3><p>Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST API development and layered architecture.</p></article>
+                <article class="card"><span class="card-icon">02</span><h3>Application Security</h3><p>Spring Security, JWT authentication, role-based access control, password hashing, validation and exception handling.</p></article>
+                <article class="card"><span class="card-icon">03</span><h3>Databases</h3><p>PostgreSQL, MySQL, SQL, relational database design, relationships, normalization and JPA persistence.</p></article>
+                <article class="card"><span class="card-icon">04</span><h3>Python & Django</h3><p>Python, Django, Django REST Framework, model-driven applications and backend integration.</p></article>
+                <article class="card"><span class="card-icon">05</span><h3>Frontend Development</h3><p>HTML5, CSS3, JavaScript, responsive layouts, browser interactions and connecting interfaces to backend services.</p></article>
+                <article class="card"><span class="card-icon">06</span><h3>Testing & Tooling</h3><p>Postman, JUnit, Mockito, Git, GitHub, IntelliJ IDEA, Visual Studio Code, Windows and Linux.</p></article>
+            </div>
+        </section>
+
+        <section class="content-section" id="projects">
+            <div class="section-head">
+                <span class="section-kicker">Selected Work</span>
+                <h2>Projects</h2>
+                <p>Academic and personal projects demonstrating backend development, application security, database design and web development.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 01</span><span class="status">Development Project</span></div>
+                    <h3>InventoryPro — Inventory Management System</h3>
+                    <p>A Django-based inventory management application developed around business data and operational workflows. The project includes product, supplier, inventory-ledger, purchasing and payment functionality, with a PostgreSQL data layer and automated tests.</p>
+                    <div class="tech-stack"><span>Python</span><span>Django</span><span>DRF</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/lovingstonepeter" target="_blank" rel="noopener noreferrer">Explore GitHub profile →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 02</span><span class="status">Development Project</span></div>
+                    <h3>Red Devils Football Management System</h3>
+                    <p>A football management web application focused on team operations, player records, staff roles and administrative workflows. It explores secure authentication, role-based access, server-rendered views and structured backend services.</p>
+                    <div class="tech-stack"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Thymeleaf</span><span>PostgreSQL</span></div>
+                    <a class="project-link" href="https://github.com/lovingstonepeter/red-devils-football-management-system" target="_blank" rel="noopener noreferrer">View repository →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 03</span><span class="status">Academic Project</span></div>
+                    <h3>Student Project Management System</h3>
+                    <p>A web application for organizing student project information and supporting project-management workflows. The project provided practical experience with Django application structure, data models, views, templates and testing.</p>
+                    <div class="tech-stack"><span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/Jmpyang/student-project-management-system" target="_blank" rel="noopener noreferrer">View repository →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 04</span><span class="status">Academic Group Project</span></div>
+                    <h3>Student Industrial Attachment Management</h3>
+                    <p>A Django application supporting student industrial-attachment workflows, including host-organization records and attachment applications. The project uses Django models, forms, views, templates and automated tests.</p>
+                    <div class="tech-stack"><span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>PostgreSQL</span><span>Testing</span></div>
+                    <a class="project-link" href="https://github.com/lovingstonepeter/student-industrial-attachment-management" target="_blank" rel="noopener noreferrer">View repository →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 05</span><span class="status">Academic Project</span></div>
+                    <h3>Elimu-Predict</h3>
+                    <p>An AI-oriented student-performance monitoring and resource-allocation concept intended to support educational decision-making through application data and machine-learning integration.</p>
+                    <div class="tech-stack"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Python</span><span>Flask</span><span>JWT</span></div>
+                    <a class="project-link" href="https://github.com/lovingstonepeter/elimu_predict_backend-main" target="_blank" rel="noopener noreferrer">View repository →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 06</span><span class="status">Concept / In Development</span></div>
+                    <h3>CredLink — Alternative Credit Assessment</h3>
+                    <p>A proposed financial-technology platform exploring how structured digital transaction histories from informal traders could support alternative credit assessment and financial visibility.</p>
+                    <div class="tech-stack"><span>Backend Design</span><span>Database Design</span><span>FinTech</span><span>AI Concepts</span></div>
+                    <a class="project-link" href="https://github.com/lovingstonepeter" target="_blank" rel="noopener noreferrer">View GitHub profile →</a>
+                </article>
+                <article class="card">
+                    <div class="project-top"><span class="project-number">PROJECT 07</span><span class="status">Portfolio Demonstration</span></div>
+                    <h3>Responsive Frontend Development</h3>
+                    <p>Frontend work using standard web technologies to build responsive page structures, reusable styling, navigation and interactive browser behavior without relying on a frontend framework.</p>
+                    <div class="tech-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section" id="approach">
+            <div class="section-head">
+                <span class="section-kicker">Engineering Principles</span>
+                <h2>How I Approach Development</h2>
+                <p>I focus on more than making an application work: I aim to understand the engineering decisions behind it.</p>
+            </div>
+            <div class="approach-grid">
+                <article class="card"><span class="card-icon">01</span><h3>Security First</h3><p>Use authentication, authorization, validation and safe configuration practices.</p></article>
+                <article class="card"><span class="card-icon">02</span><h3>Clear Architecture</h3><p>Separate responsibilities across controllers, services, repositories and domain models.</p></article>
+                <article class="card"><span class="card-icon">03</span><h3>Data Integrity</h3><p>Design relational data structures with suitable constraints and persistence strategies.</p></article>
+                <article class="card"><span class="card-icon">04</span><h3>Quality & Testing</h3><p>Validate behavior through API testing, automated tests and meaningful error handling.</p></article>
+            </div>
+        </section>
+
+        <section class="content-section" id="education">
+            <div class="section-head">
+                <span class="section-kicker">Academic Background</span>
+                <h2>Education</h2>
+            </div>
+            <div class="card education-card">
+                <h3>Bachelor of Science in Information Technology</h3>
+                <div class="education-meta">Masinde Muliro University of Science and Technology (MMUST) · 2023–Present</div>
+                <p class="muted">School of Computing and Informatics. Areas of academic interest include software engineering, database systems, web application development, software project management and emerging computing technologies.</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="contact">
+            <div class="contact-panel">
+                <span class="section-kicker">Get in Touch</span>
+                <h2>Let's Build Something Useful.</h2>
+                <p>I am interested in software engineering opportunities, technical collaboration and projects involving backend development, secure APIs and practical web applications.</p>
+                <a class="btn btn-primary" href="mailto:lovingstonepeter@gmail.com">Contact Me ↗</a>
+                <div class="social-links">
+                    <a href="https://github.com/lovingstonepeter" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/lovingstone-ochieng-peter-994640357/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:lovingstonepeter@gmail.com">Email</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <div class="container">© <span id="year"></span> Lovingstone Ochieng Peter. Built with purpose and a commitment to continuous learning.</div>
+</footer>
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.getElementById("main-nav");
+
+    menuButton.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navigation.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            navigation.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+</body>
+</html>
